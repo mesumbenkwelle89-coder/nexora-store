@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NEXORA — smart finds and everyday essentials. Discover practical tech accessories.">
+<meta name="theme-color" content="#101827">
+<title>NEXORA — Smart Finds. Worldwide.</title>
+<style>
+:root{--ink:#101827;--muted:#667085;--line:#e8ebf0;--paper:#f7f8fb;--accent:#b7f36b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 24px}
+header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;background:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand{font-size:24px;font-weight:900;letter-spacing:2px}.brand span{color:#739c35}
+.navlinks{display:flex;gap:28px;font-size:14px;color:#475467}.cartbtn{border:0;background:var(--ink);color:#fff;padding:12px 17px;border-radius:999px;font-weight:700;cursor:pointer}
+.hero{background:var(--ink);color:#fff;padding:76px 0 82px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.kicker{color:var(--accent);font-size:12px;letter-spacing:2px;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-3px;margin:18px 0}.hero p{font-size:17px;line-height:1.7;color:#c4cbd5;max-width:510px}
+.cta{display:inline-block;background:var(--accent);color:#17220e;padding:15px 22px;border-radius:8px;font-weight:800;margin-top:16px}
+.hero-art{min-height:300px;border:1px solid #344155;border-radius:24px;background:radial-gradient(circle at 50% 40%,#33445b,#172234 65%);display:grid;place-items:center;position:relative}
+.orbit{width:230px;height:230px;border:1px solid #64748b;border-radius:50%;display:grid;place-items:center;transform:rotate(-18deg)}
+.orbit:before{content:"";width:150px;height:150px;border:1px solid #718096;border-radius:50%;position:absolute}
+.glyph{font-size:84px;filter:drop-shadow(0 12px 24px #0008);transform:rotate(18deg)}
+.float{position:absolute;background:#fff;color:#172033;padding:10px 14px;border-radius:10px;font-size:12px;font-weight:800;box-shadow:0 8px 30px #0003}.f1{top:40px;left:20px}.f2{right:18px;bottom:45px}
+.trust{padding:24px 0;border-bottom:1px solid var(--line)}.trustrow{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#475467;font-size:13px;font-weight:650}
+section{padding:66px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.eyebrow{font-size:11px;letter-spacing:1.7px;color:#739c35;font-weight:900;text-transform:uppercase}h2{font-size:34px;letter-spacing:-1px;margin:8px 0}.sub{color:var(--muted);line-height:1.6;margin:0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s}.product:hover{transform:translateY(-4px);box-shadow:0 14px 35px #10182712}
+.productart{height:185px;background:var(--paper);display:grid;place-items:center;font-size:64px}.productbody{padding:17px}.tag{font-size:10px;letter-spacing:1px;color:#739c35;font-weight:900;text-transform:uppercase}.product h3{font-size:16px;margin:8px 0}.desc{font-size:12px;color:var(--muted);line-height:1.5;min-height:36px}.price{font-weight:900;font-size:18px;margin:13px 0}.add{width:100%;border:0;background:var(--ink);color:#fff;border-radius:8px;padding:12px;font-weight:750;cursor:pointer}.add:hover{background:#2b3b53}
+.note{background:#f5f7f2;border:1px solid #e2ebd8;border-radius:12px;padding:15px 18px;color:#475467;font-size:12px;line-height:1.6;margin-top:24px}
+.banner{background:#eef4e7;border-radius:20px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:24px}.banner h2{max-width:480px}.banner p{color:#58634d;line-height:1.6;max-width:500px}
+footer{background:var(--ink);color:#fff;padding:36px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#aeb8c6;line-height:1.7}
+.drawer{position:fixed;inset:0;background:#10182777;display:none;justify-content:flex-end;z-index:5}.drawer.open{display:flex}.panel{background:#fff;width:min(430px,100%);height:100%;padding:25px;overflow:auto}.panelhead{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:#eef0f4;border-radius:50%;width:36px;height:36px;font-size:20px;cursor:pointer}.cartline{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:16px 0;font-size:14px}.qty{display:flex;gap:8px;align-items:center}.qty button{border:1px solid var(--line);background:white;border-radius:5px;padding:3px 8px;cursor:pointer}.total{display:flex;justify-content:space-between;font-weight:900;font-size:18px;padding:20px 0}.copy{width:100%;border:0;border-radius:8px;background:var(--ink);color:#fff;padding:14px;font-weight:800;cursor:pointer}.empty{color:var(--muted);padding:35px 0}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:250px}.grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
+@media(max-width:480px){.wrap{padding:0 17px}.hero{padding:55px 0}.grid{gap:11px}.productart{height:135px;font-size:48px}.productbody{padding:12px}.sectionhead{display:block}.banner{padding:25px;display:block}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">NEX<span>O</span>RA</a><nav class="navlinks"><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav><button class="cartbtn" onclick="toggleCart()">Bag (<span id="count">0</span>)</button></div></header>
+<main>
+<div class="hero"><div class="wrap hero-grid"><div><div class="kicker">Everyday upgrades, thoughtfully found</div><h1>Smart finds.<br>Better everyday.</h1><p>Discover practical tech accessories and useful essentials selected to make daily life simpler. A fresh world of finds, all in one place.</p><a class="cta" href="#shop">Explore the collection ↗</a></div><div class="hero-art"><div class="orbit"><div class="glyph">✦</div></div><div class="float f1">CURATED FINDS</div><div class="float f2">NEXORA / 001</div></div></div></div>
+<div class="trust"><div class="wrap trustrow"><span>✦ Practical everyday products</span><span>✦ Simple product discovery</span><span>✦ Worldwide-focused brand</span><span>✦ New finds added over time</span></div></div>
+<section id="shop"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">The collection</div><h2>Popular picks</h2><p class="sub">Explore our featured everyday essentials.</p></div></div><div class="grid" id="products"></div><div class="note"><b>Launch catalogue notice:</b> These are sample product listings and indicative prices for storefront design only. Stock, supplier availability, final prices, shipping destinations, delivery times and payment methods have not yet been confirmed. No payment is collected on this website.</div></div></section>
+<section id="about" style="background:#f8f9fb"><div class="wrap"><div class="eyebrow">The NEXORA idea</div><h2>Useful things. Less noise.</h2><p class="sub" style="max-width:650px">NEXORA is a new independent shopping brand focused on practical technology accessories and everyday essentials. We believe good finds should be simple to discover and easy to understand.</p></div></section>
+<section id="contact"><div class="wrap"><div class="banner"><div><div class="eyebrow">Have a product in mind?</div><h2>Tell us what you'd love to find.</h2><p>Build a request from the bag and copy the summary to share with NEXORA. Orders are not confirmed until availability, delivery and payment are agreed directly.</p></div><a class="cta" href="#shop">Browse products ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><div class="brand">NEXORA</div><small>SMART FINDS. WORLDWIDE.</small></div><small>© 2026 NEXORA. Independent launch storefront.<br>Product and delivery details are confirmed before any order.</small></div></footer>
+<div class="drawer" id="drawer" onclick="if(event.target===this)toggleCart()"><div class="panel"><div class="panelhead"><h2>Your bag</h2><button class="close" onclick="toggleCart()">×</button></div><div id="cartitems"></div><div class="total"><span>Indicative total</span><span id="total">0 FCFA</span></div><button class="copy" onclick="copyOrder()">Copy order request</button><p class="sub" style="font-size:12px;margin-top:13px">This copies your selected items and contact request. It does not place an order or take payment.</p></div></div>
+<script>
+const items=[
+{id:1,name:"Wireless Bluetooth Earbuds",category:"Audio",desc:"Compact everyday audio companion.",price:8500,emoji:"🎧"},
+{id:2,name:"Portable Power Bank",category:"Power",desc:"Extra battery for days on the move.",price:12000,emoji:"🔋"},
+{id:3,name:"Adjustable Phone Stand",category:"Accessories",desc:"A hands-free setup for desk or home.",price:4500,emoji:"📱"},
+{id:4,name:"Smart Fitness Watch",category:"Wearables",desc:"A simple wearable for everyday routines.",price:18000,emoji:"⌚"},
+{id:5,name:"USB-C Fast Charging Cable",category:"Power",desc:"A handy cable for compatible devices.",price:3000,emoji:"🔌"},
+{id:6,name:"Mini Bluetooth Speaker",category:"Audio",desc:"Portable sound for everyday listening.",price:9500,emoji:"🔊"},
+{id:7,name:"LED Desk Light",category:"Essentials",desc:"A practical light for your workspace.",price:7000,emoji:"💡"},
+{id:8,name:"Travel Tech Organizer",category:"Essentials",desc:"Keep small accessories together.",price:6000,emoji:"🎒"}
+];
+const bag={};
+const fmt=n=>n.toLocaleString("en-US")+" FCFA";
+document.getElementById("products").innerHTML=items.map(p=>'<article class="product"><div class="productart">'+p.emoji+'</div><div class="productbody"><div class="tag">'+p.category+'</div><h3>'+p.name+'</h3><div class="desc">'+p.desc+'</div><div class="price">'+fmt(p.price)+'</div><button class="add" onclick="add('+p.id+')">Add to bag</button></div></article>').join("");
+function add(id){bag[id]=(bag[id]||0)+1;update();document.getElementById("drawer").classList.add("open")}
+function update(){let count=Object.values(bag).reduce((a,b)=>a+b,0),total=0;document.getElementById("count").textContent=count;let lines=items.filter(p=>bag[p.id]).map(p=>{total+=p.price*bag[p.id];return '<div class="cartline"><div><b>'+p.name+'</b><br><small>'+fmt(p.price)+' each</small></div><div class="qty"><button onclick="change('+p.id+',-1)">−</button>'+bag[p.id]+'<button onclick="change('+p.id+',1)">+</button></div></div>'});document.getElementById("cartitems").innerHTML=lines.join("")||'<div class="empty">Your bag is empty. Add a product to begin.</div>';document.getElementById("total").textContent=fmt(total)}
+function change(id,n){bag[id]+=n;if(bag[id]<=0)delete bag[id];update()}
+function toggleCart(){document.getElementById("drawer").classList.toggle("open")}
+function copyOrder(){let chosen=items.filter(p=>bag[p.id]);if(!chosen.length){alert("Your bag is empty.");return}let total=chosen.reduce((s,p)=>s+p.price*bag[p.id],0);let msg="Hello NEXORA, I would like to enquire about these items:\n"+chosen.map(p=>p.name+" x "+bag[p.id]+" — "+fmt(p.price*bag[p.id])).join("\n")+"\nIndicative total: "+fmt(total)+"\nPlease confirm availability, final price, shipping to my country and payment options. This is an enquiry, not a confirmed order.";if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(()=>alert("Order request copied. You can now paste and share it."),()=>fallback(msg))}else fallback(msg)}
+function fallback(msg){let t=document.createElement("textarea");t.value=msg;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();alert("Order request copied. You can now paste and share it.")}
+update();
+</script></body></html>

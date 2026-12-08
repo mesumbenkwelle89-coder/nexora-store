@@ -1,2 +1,1 @@
-# nexora-store
-NEXORA — Smart Finds. Worldwide. Global ecommerce storefront
+# NEXORA — Smart Finds. Worldwide.\n\nPublic launch storefront hosted with GitHub Pages. Product listings and prices are illustrative; stock, suppliers, shipping, payment processing and order fulfilment are not yet connected.\n
